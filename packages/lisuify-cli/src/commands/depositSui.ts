@@ -38,5 +38,5 @@ const depositSui = async (
     txb,
   });
 
-  execute(txb);
+  await execute(txb);
 };
